@@ -31,34 +31,25 @@ Repositori resmi untuk Proyek Berbasis Projek (PjBL) kelompok dalam membangun si
 Dokumentasi migrasi tabel `patroli_log` untuk sistem **SIPATROLI HUTAN** pada database `nongko_ijo_backup` menggunakan **PostgreSQL & TimescaleDB** di lingkungan **Ubuntu 24.04**.
 
 ## Struktur Repositori
-```text
 praktikum-basis-data/
 │
 ├── mysql/
-│   └── source-schema-and-data/
-│
-├── migration/
-│   ├── extraction/
-│   │   └── extract_patroli_log.sql
-│   ├── transformation/
-│   │   └── transform_patroli_log.sql
-│   └── loading/
-│       └── load_hypertable_patroli_log.sql
-│
-├── target-dbms/
-│   ├── structure/
-│   │   └── patroli_log_timescaledb.sql
-│   ├── crud/
-│   │   └── crud_patroli_log.sql
-│   └── workload-query/
-│       └── workload_time_bucket.sql
+│   ├── query/
+│   │   ├── query-before.sql
+│   │   └── query-after.sql
+│   │
+│   ├── index/
+│   │   └── index-optimization.sql
+│   │
+│   └── transaction/
+│       └── transaction-test.sql
 │
 ├── evidence/
-│   └── screenshots/
-│       ├── aktivitas-1-ekstraksi-data.png
-│       ├── aktivitas-2-transformasi-struktur.png
-│       ├── aktivitas-3-hypertable-chunk.png
-│       ├── aktivitas-4-pengujian-crud.png
-│       └── aktivitas-5-workload-time-bucket.png
+│   ├── explain-before/
+│   ├── explain-after/
+│   └── transaction/
+│
+├── analysis/
+│   └── performance-and-tradeoff.md
 │
 └── README.md
